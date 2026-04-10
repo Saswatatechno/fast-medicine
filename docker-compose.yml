@@ -1,0 +1,30 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: webappdb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend
+    environment:
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_NAME: webappdb
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      PORT: 4567
+    depends_on:
+      - db
+    ports:
+      - "4567:4567"
+
+volumes:
+  db_data:

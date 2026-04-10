@@ -1,0 +1,19 @@
+/# Build
+target/
+*.jar
+
+/.idea
+.vscode
+*.iml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Docker
+db_data/
+
+# OS
+.DS_Store
