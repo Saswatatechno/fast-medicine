@@ -5,7 +5,7 @@ Small starter web application that demonstrates a Java-based HTTP API, a Postgre
 Features
 - Java backend (Spark Java) with simple REST endpoints
 - PostgreSQL schema and Docker Compose for local development
-- Python "seed.py" script to populate sample data
+- Python 'seed.py' script to populate sample data
 - CI workflow (GitHub Actions) to build the Java backend
 
 Getting started (Docker Compose)
